@@ -17,6 +17,10 @@ First development version. Not yet released.
 - A full-screen window, a first-run welcome, a sample character, and a **Test setup** button.
 - A Windows installer that checks your graphics card, driver, and disk space.
 
+### Changed
+- Supported After Effects version is now **After Effects 2027** (27.0) only. The panel's host range is `[27.0,99.9]`.
+
 ### Known limits
 - The After Effects plug-in could not be built or tried in the development environment. See `docs/ae_test_checklist.md`.
 - The models in this version are not trained on real art yet.
+- The After Effects 2027 install folder and registry key are assumed, not checked on a real install.

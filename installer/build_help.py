@@ -99,5 +99,6 @@ if __name__ == "__main__":
     open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8").write(PAGE.format(body=body))
     img = os.path.join(root, "docs", "images")
     if os.path.isdir(img):
-        shutil.copytree(img, os.path.join(out_dir, "images"), dirs_exist_ok=True)
+        # eval/ holds developer evaluation sheets; the in-panel guide never shows them
+        shutil.copytree(img, os.path.join(out_dir, "images"), dirs_exist_ok=True, ignore=shutil.ignore_patterns("eval"))
     print("wrote", os.path.join(out_dir, "index.html"))

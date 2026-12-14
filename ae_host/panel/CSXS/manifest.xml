@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Voxy EasyAnimator panel (CEP HTML panel). Two windows: the dockable panel, and a floating "full screen" window.
-  DRAFT: the After Effects version range in <HostList> is a placeholder. Confirm the supported versions
-  (see docs/decisions-needed.md) before release.
+  Supported host: After Effects 2027 (version 27.0) and later, as chosen by the project owner. Keep this range in step
+  with installer/supported_ae_versions.json. Not yet loaded in a real After Effects (see docs/ae_test_checklist.md).
 -->
 <ExtensionManifest Version="7.0" ExtensionBundleId="com.voxy.easyanimator" ExtensionBundleVersion="0.1.0" ExtensionBundleName="Voxy EasyAnimator"
                    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
@@ -12,7 +12,7 @@
   </ExtensionList>
   <ExecutionEnvironment>
     <HostList>
-      <Host Name="AEFT" Version="[22.0,99.9]"/>
+      <Host Name="AEFT" Version="[27.0,99.9]"/>
     </HostList>
     <LocaleList><Locale Code="All"/></LocaleList>
     <RequiredRuntimeList><RequiredRuntime Name="CSXS" Version="9.0"/></RequiredRuntimeList>

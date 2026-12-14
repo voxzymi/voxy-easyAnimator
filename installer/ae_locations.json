@@ -1,6 +1,6 @@
 {
   "verified": false,
-  "note": "These install locations were written from memory of Adobe's layout and could NOT be checked against Adobe's documentation (the documentation host was not reachable from the build environment). Verify each on a real machine before release (docs/install_test_checklist.md).",
+  "note": "These install locations were written from memory of Adobe's layout and could NOT be checked against Adobe's documentation (the documentation host was not reachable from the build environment). The only supported version is After Effects 2027 (registry key 27.0, folder Adobe After Effects 2027); both follow the pattern of older versions and are unchecked. Verify each on a real machine before release (docs/install_test_checklist.md).",
   "ae_install_detection": [
     {"how": "registry", "hive": "HKLM", "key": "SOFTWARE\\Adobe\\After Effects\\<registry_key>", "value": "InstallPath"},
     {"how": "folder", "pattern": "%ProgramFiles%\\Adobe\\<folder>"}

@@ -12,6 +12,24 @@
     and recommends the HTML5 panel route.
 - **Please verify** the roadmap on Adobe's developer site; dates differ between sources.
 
+### Update for After Effects 2027 (checked 2026-12-14)
+
+The project now targets After Effects 2027 (version 27.0, released November 2026). Two web searches (search summaries only;
+the Adobe pages themselves were not reachable from this environment, so none of this was read at the source) report:
+
+- A UXP **public beta** for After Effects is open. One Adobe post says UXP plugins can be built and tested against
+  After Effects **27.1 and later** with UXP Developer Tool 2.4. Adobe's migration page lists UXP general availability (with
+  hybrid plug-ins) for **Q2 2027**.
+- **CEP:** marketplace cut-off and default-disabling are scheduled for **December 2028** (users can switch it back on);
+  one source says removal from December 2029. I found no source saying CEP is removed in 2027.
+- An After Effects **27.0 SDK** has been published, with a note to recompile plug-ins. Its contents (compiler, platform
+  changes, PiPL or folder changes) were **not** read.
+- One bug report says new CEP extensions failed to load in After Effects 26.3. That is a different problem from removal,
+  but it is a reason to test the panel on a real 2027 install first (checklist items B1 to B3).
+
+**What this means for the choice:** CEP is still the supported way to ship a panel for 2027 and is the only one that is not
+beta, so it stays. The UXP adapter swap described below is the migration path once UXP is general availability.
+
 ## Decision
 
 A **CEP HTML panel**, because it is what works and is supported today, with all behaviour in plain JavaScript modules that know nothing
